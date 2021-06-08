@@ -14,4 +14,4 @@ tabix --csi hg38.refGene.bed.gz
 ```
 
 
-# hg38.refGene.bed.gz can then be passed to `jigv` via `--annotation hg38.refGene.bed.gz`
+hg38.refGene.bed.gz can then be passed to `jigv` via `--annotation hg38.refGene.bed.gz`
